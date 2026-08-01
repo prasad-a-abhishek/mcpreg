@@ -1,6 +1,8 @@
 # mcpreg — QA Report (cycle 15)
 
 **VERDICT: SHIP**
+tests_passing: true
+tests_total: 135
 
 ## Environment
 
