@@ -123,4 +123,4 @@ OK: no secrets found
 runs the full test suite, and requires `VERDICT: SHIP` in this file.
 The gate passed.
 
-## VERDICT: SHIP
+VERDICT: SHIP
