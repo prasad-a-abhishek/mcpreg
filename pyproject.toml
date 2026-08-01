@@ -1,0 +1,56 @@
+[project]
+name = "mcpreg"
+version = "0.1.0"
+description = "MCP tool registry introspection server — enumerate tools from any MCP server via stdio"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Repo Factory", email = "noreply@example.com"},
+]
+keywords = ["mcp", "model-context-protocol", "tool-introspection", "mcp-server", "registry"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+# mcp is the one explicit runtime dependency permitted by the spec (acceptance
+# criterion #9 allows `mcp` + stdlib only; all other third-party packages would
+# be a contract violation).
+dependencies = [
+    "mcp>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.scripts]
+mcpreg = "mcpreg.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/prasad-a-abhishek/mcpreg"
+Repository = "https://github.com/prasad-a-abhishek/mcpreg"
+Issues = "https://github.com/prasad-a-abhishek/mcpreg/issues"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mcpreg = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-q"
