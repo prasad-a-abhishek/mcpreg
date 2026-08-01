@@ -1,6 +1,6 @@
 # mcpreg
 
-[![PyPI](https://img.shields.io/badge/pypi-not%20published-lightgrey)](https://pypi.org)
+[![PyPI](https://img.shields.io/badge/pypi-mcpreg%200.1.0-blue)](https://pypi.org/project/mcpreg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Tests](https://img.shields.io/badge/tests-135%20passing-brightgreen.svg)](tests/)
@@ -148,10 +148,10 @@ options:
 
 ## Install from source
 
-`mcpreg` is not yet published to PyPI. To install from GitHub:
+Install from PyPI:
 
 ```bash
-pip install git+https://github.com/prasad-a-abhishek/mcpreg.git
+pip install mcpreg
 ```
 
 Or clone and `pip install -e .` for development.
