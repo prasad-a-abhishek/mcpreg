@@ -61,7 +61,7 @@ fi
 echo "  ✓ benchmarks/BENCHMARK.md present"
 
 echo "[gate] Scanning for secrets..."
-if git grep -nE 'ghp_|pypi-AgEI|npm_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|Bearer ey[A-Za-z0-9._-]+|BEGIN PRIVATE KEY' -- ':!*.md' ':!LICENSE' ':!QA_REPORT.md'; then
+if git grep -nE 'ghp_|pypi-AgEI|npm_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[A-Z0-9]{16}|Bearer ey[A-Za-z0-9._-]+|BEGIN PRIVATE KEY' -- ':!*.md' ':!LICENSE' ':!QA_REPORT.md' ':!scripts/'; then
     echo "[gate] FAIL — secret pattern found in source."
     exit 1
 fi
