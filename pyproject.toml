@@ -1,6 +1,6 @@
 [project]
-name = "mcpreg"
-version = "0.1.0"
+name = "mcpreg-cli"
+version = "0.1.1"
 description = "MCP tool registry introspection server — enumerate tools from any MCP server via stdio"
 readme = "README.md"
 license = {text = "MIT"}
