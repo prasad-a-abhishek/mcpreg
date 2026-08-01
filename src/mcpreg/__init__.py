@@ -38,4 +38,4 @@ __all__ = [
     "query_tools_of",
     "wrap",
 ]
-__version__ = "0.1.1"
+__version__ = "0.1.2"
